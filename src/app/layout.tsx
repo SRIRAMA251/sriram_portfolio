@@ -5,6 +5,9 @@ export const metadata: Metadata = {
   title: "Sriram Portfolio — Sriram A",
   description:
     "Portfolio of Sriram A, Software Developer 2 specializing in Drupal 7–11 backend architecture, PHP, large-scale CMS migrations, Apache Solr, and Adobe Experience Manager (AEM).",
+  verification: {
+    google: "cCQPiFXJ51hAuEYCakw4JnQSA1kJbfozOKTcMGtppko",
+  },
 };
 
 export default function RootLayout({
